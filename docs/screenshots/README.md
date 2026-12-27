@@ -1,6 +1,6 @@
 # Bookworm screenshots
 
-These are live captures from the public deployment at `https://bookworm-iota-livid.vercel.app`.
+These are live captures from the public deployment at `https://bookworm-ashen.vercel.app`.
 
 ## Desktop
 
